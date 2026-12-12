@@ -1,42 +1,109 @@
-# hanjiaqian123
 
-# Hi, I'm hanjiaqian123 👋
+<div align="center">
 
-### Software Engineering Student | AI Enthusiast
+# ░▒▓ DEVELOPER SPACE ▓▒░
 
-🎓 Software Engineering Student at Central South University.
+### DIGITAL PROJECTS & OPEN SOURCE
 
-💻 Interested in Artificial Intelligence and Software Engineering.
+`BUILD` · `CREATE` · `INNOVATE`
 
-🌱 Currently learning C++, Python, React Native and AI Agents.
+**SOFTWARE DEVELOPMENT | AI | OPEN SOURCE**
 
-🔭 Exploring the intersection of AI and Software Development.
-
-## 🚀 My Projects
-
-- **WeatherFit** — An AI-powered intelligent outfit recommendation application.
-- **C++ Learning** — Algorithms, pointers, data structures and programming practice.
-- **My AI Agent** — Exploring AI agent development.
-
-## 🛠️ Tech Stack
-
-- Languages: C++, Python, TypeScript
-- Frontend: React Native, React
-- Tools: Git, GitHub, VS Code
-- Interests: AI Agents, LLMs, Software Engineering
-
-## 📚 Currently Learning
-
-- Data Structures and Algorithms
-- Transformer Architecture
-- AI Agent Development
-- Full-stack Development
-
-## 🎯 My Goal
-
-Build useful software, explore AI, and keep learning.
+</div>
 
 ---
 
-⭐ Thanks for visiting my GitHub profile!
+## ⚡ FEATURED PROJECTS
 
+### 🌦️ WeatherFit
+
+**AI-Powered Outfit Recommendation**
+
+An intelligent application combining weather information, clothing recognition and personalized outfit recommendations.
+
+- Weather-based outfit recommendations
+- AI clothing recognition
+- Daily outfit planning
+- Mobile application development
+
+`React Native` `Expo` `TypeScript`
+
+[Explore Repository](https://github.com/hanjiaqian123/-)
+
+---
+
+### 🤖 MyAgent
+
+**Personal AI Agent Project**
+
+A Python-based project exploring personal assistant development and command-line interaction.
+
+- Interactive CLI
+- Command handling
+- Python application development
+- Agent development exploration
+
+`Python` `Rich` `dotenv`
+
+---
+
+## 🏢 TEAM & COLLABORATION
+
+### InnOSeed Lab
+
+A collaborative software development organization.
+
+[Explore Organization →](https://github.com/CSU-InnOSeed)
+
+**Public Team Repositories**
+
+| Project | Description |
+|---|---|
+| [csu-teamup](https://github.com/CSU-InnOSeed/csu-teamup) | Team-up platform |
+| [csu-teamup-frontend](https://github.com/CSU-InnOSeed/csu-teamup-frontend) | Frontend development |
+| [decoding](https://github.com/CSU-InnOSeed/decoding) | Web security project |
+| [homepage](https://github.com/CSU-InnOSeed/homepage) | Organization website |
+
+---
+
+## 📂 PUBLIC REPOSITORIES
+
+### Personal Repositories
+
+- [WeatherFit](https://github.com/hanjiaqian123/-)
+- [GitHub Profile](https://github.com/hanjiaqian123/hanjiaqian123)
+
+### Open Source Forks
+
+- [DeepTutor](https://github.com/hanjiaqian123/DeepTutor)
+  - Fork of HKUDS/DeepTutor
+- [Claude Code](https://github.com/hanjiaqian123/claude-code)
+  - Fork of anthropics/claude-code
+
+---
+
+## 🛠️ TECHNOLOGY
+
+**Languages**
+
+`C++` `Python` `TypeScript` `JavaScript`
+
+**Frameworks & Tools**
+
+`React Native` `React` `Expo` `Git` `GitHub`
+
+**Exploring**
+
+`AI Agents` `LLMs` `Software Engineering`
+
+---
+
+<div align="center">
+
+### `> KEEP BUILDING_`
+
+**END OF TRANSMISSION**
+
+`[ SYSTEM STATUS: ACTIVE ]`
+
+</div>
