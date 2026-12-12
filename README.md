@@ -1,6 +1,6 @@
-# hajiaqian123
+# hanjiaqian123
 
-# Hi, I'm Hanjiaqian 👋
+# Hi, I'm hanjiaqian123 👋
 
 ### Software Engineering Student | AI Enthusiast
 
