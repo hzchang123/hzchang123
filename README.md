@@ -1,190 +1,89 @@
 
-<!-- =============== CYBERPUNK PROFILE =============== -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,25:25105A,55:713BFF,100:00D9FF&height=260&section=header&text=Hi%2C%20hanjiaqian123&fontSize=48&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=PROJECTS%20%7C%20TECHNOLOGY%20%7C%20OPEN%20SOURCE&descAlignY=60&descSize=15" width="100%"/>
+# Hi 123 👋
 
-<br/>
+**A curious mind, a creative journey, and a little corner of the internet.**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=900&color=00D9FF&center=true&vCenter=true&width=750&lines=Welcome+to+my+digital+space.;Building+ideas+into+reality.;Exploring+AI+and+software.;Code.+Create.+Innovate." />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/SOFTWARE-DEVELOPMENT-00D9FF?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/AI-EXPLORATION-713BFF?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/OPEN-SOURCE-FF4FD8?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=B9A5FF&center=true&vCenter=true&width=560&lines=Curious+about+the+world;Turning+ideas+into+little+creations;Learning+one+step+at+a+time" alt="A little animated introduction" />
 
 </div>
 
 ---
 
-## ░▒▓ DEVELOPER TERMINAL ▓▒░
+## ✦ A little introduction
 
-```python
-class DeveloperSpace:
+I enjoy exploring new ideas, creating useful things, and learning through every project.
 
-    def __init__(self):
-        self.identity = "hanjiaqian123"
-        self.focus = [
-            "Software Development",
-            "Artificial Intelligence",
-            "Open Source"
-        ]
-        self.motto = "Build. Create. Innovate."
+This page is a small collection of things I've made and the journey behind them.
 
-    def initialize(self):
-        return "SYSTEM ONLINE"
-
-developer = DeveloperSpace()
-print(developer.initialize())
+```yaml
+hello: "hi 123"
+currently: "exploring · learning · creating"
+my_favorite_part: "turning an idea into something real"
 ```
 
+## ✦ Things I've made
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <img src="./assets/profile/weatherfit.png" width="132" alt="WeatherFit" />
+      <h3>WeatherFit</h3>
+      <p>A little companion that connects the weather with everyday outfit choices.</p>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img src="./assets/profile/myagent.png" width="132" alt="MyAgent" />
+      <h3>MyAgent</h3>
+      <p>A personal assistant experiment, growing one idea at a time.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <img src="./assets/profile/mypersonalwebsite.png" width="132" alt="MyPersonalWebsite" />
+      <h3>MyPersonalWebsite</h3>
+      <p>A little home for my interests, thoughts, and milestones.</p>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img src="./assets/profile/cpp-lab.png" width="132" alt="C++ Lab" />
+      <h3>C++ Lab</h3>
+      <p>Small experiments and practice projects from my learning journey.</p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/hzchang123?tab=repositories">Explore all my repositories ↗</a>
+</p>
+
 ---
 
+## ✦ Along the way
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hzchang123&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub activity graph" />
+</div>
+
 <details>
-<summary><strong>⚡ MAIN CONTENT — CLICK TO EXPLORE</strong></summary>
+  <summary>🌱 What I'm exploring lately</summary>
+  <br />
 
-<br/>
+  - Finding interesting ways to bring ideas to life.
+  - Making my existing projects more thoughtful and useful.
+  - Learning through building, trying, and improving.
+</details>
 
 <details>
-<summary><strong>🚀 FEATURED PROJECTS</strong></summary>
+  <summary>🌙 A little note</summary>
+  <br />
 
-<br/>
-
-<img src="https://api.dicebear.com/11.x/pixel-art/svg?seed=WeatherFit&backgroundColor=101a35" width="76" align="right" alt="WeatherFit pixel character"/>
-
-### 🌦️ WeatherFit
-
-**AI-Powered Intelligent Outfit Recommendation**
-
-An intelligent application combining weather information, clothing recognition and personalized outfit recommendations.
-
-- Weather-based outfit recommendations
-- AI clothing recognition
-- Personalized outfit planning
-- Mobile application development
-
-`React Native` `Expo` `TypeScript`
-
-[→ EXPLORE PROJECT](https://github.com/Zhaodong-Cai/WeatherFit)
-
-<br clear="right"/>
-
----
-
-<img src="https://api.dicebear.com/11.x/pixel-art/svg?seed=MyAgent&backgroundColor=21143d" width="76" align="right" alt="MyAgent pixel character"/>
-
-### 🤖 MyAgent
-
-**Personal AI Agent**
-
-A Python-based project exploring personal AI assistant development.
-
-- Interactive command-line interface
-- Command handling
-- Python application development
-- AI Agent exploration
-
-`Python` `Rich` `dotenv`
-
-<br clear="right"/>
-
+  I don't have everything figured out. I'm just enjoying the process of learning, making things, and seeing how far curiosity can take me.
 </details>
 
 ---
-
-<details>
-<summary><strong>🏢 TEAM & COLLABORATION — InnOSeed Lab</strong></summary>
-
-<br/>
 
 <div align="center">
 
-<img src="https://api.dicebear.com/11.x/pixel-art/svg?seed=InnOSeedLab&backgroundColor=101a35" width="90" alt="Team pixel character"/>
-
-### InnOSeed Lab
-
-**Collaborative Software Development**
-
-[→ VISIT ORGANIZATION](https://github.com/CSU-InnOSeed)
+**Thanks for stopping by. Stay curious, and see you among the stars. ✨**
 
 </div>
-
-#### Public Team Repositories
-
-| Project | Description |
-|---|---|
-| <img src="https://api.dicebear.com/11.x/pixel-art/svg?seed=TeamUp&backgroundColor=101a35" width="42"/> | [csu-teamup](https://github.com/CSU-InnOSeed/csu-teamup) |
-| <img src="https://api.dicebear.com/11.x/pixel-art/svg?seed=Frontend&backgroundColor=21143d" width="42"/> | [csu-teamup-frontend](https://github.com/CSU-InnOSeed/csu-teamup-frontend) |
-| <img src="https://api.dicebear.com/11.x/pixel-art/svg?seed=Decoding&backgroundColor=101a35" width="42"/> | [decoding](https://github.com/CSU-InnOSeed/decoding) |
-| <img src="https://api.dicebear.com/11.x/pixel-art/svg?seed=Homepage&backgroundColor=21143d" width="42"/> | [homepage](https://github.com/CSU-InnOSeed/homepage) |
-
-</details>
-
----
-
-<details>
-<summary><strong>📂 PUBLIC REPOSITORIES</strong></summary>
-
-<br/>
-
-### Personal GitHub Repositories
-
-[→ VIEW ALL PUBLIC REPOSITORIES](https://github.com/hanjiaqian123?tab=repositories)
-
-### Open Source Projects
-
-- [DeepTutor](https://github.com/hanjiaqian123/DeepTutor)
-- [Claude Code](https://github.com/hanjiaqian123/claude-code)
-
-</details>
-
----
-
-<details>
-<summary><strong>🛠 TECHNOLOGY STACK</strong></summary>
-
-<br/>
-
-<div align="center">
-
-### LANGUAGES
-
-<img src="https://skillicons.dev/icons?i=cpp,python,ts,js,html,css&theme=dark"/>
-
-<br/><br/>
-
-### FRAMEWORKS & TOOLS
-
-<img src="https://skillicons.dev/icons?i=react,git,github,vscode&theme=dark"/>
-
-</div>
-
-<br/>
-
-`C++` `Python` `TypeScript` `JavaScript`
-
-`React Native` `React` `Expo`
-
-`Git` `GitHub` `VS Code`
-
-</details>
-
----
-
-</details>
-
-<div align="center">
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:713BFF,100:FF4FD8&height=65&section=footer&text=SYSTEM%20STATUS%3A%20ACTIVE&fontSize=23&fontColor=FFFFFF&animation=twinkling" width="90%"/>
-
-<br/>
-
-`BUILD` ◆ `CREATE` ◆ `INNOVATE`
-
-</div>
-
-<!-- =============== END OF PROFILE =============== -->
