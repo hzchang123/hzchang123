@@ -1,20 +1,31 @@
 <div align="center">
 
-# Hi 123 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Hi%20123%20👋&fontAlign=50&fontAlignY=40&color=0:6A5CFF,50:4EA1FF,100:8A7DFF&fontColor=FFFFFF&desc=Welcome%20to%20my%20little%20space&descAlign=50&descAlignY=62" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=4EA1FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+little+space.;Learning%2C+creating%2C+and+growing.;One+step+at+a+time+%F0%9F%92%99" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1400&color=7AA2FF&center=true&vCenter=true&width=760&lines=Learning+%2C+creating+%2C+and+growing.;Turning+small+ideas+into+real+things.;One+step+at+a+time+%F0%9F%92%99" alt="Typing SVG" />
 
 </div>
 
 ---
 
 <div align="center">
-
-### a little corner of the internet ✨
-
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1E3F,35:4B3FAE,70:4EA1FF,100:8A7DFF&height=180&section=header&text=A%20little%20corner%20of%20the%20internet%20%E2%9C%A8&fontSize=28&fontColor=FFFFFF&animation=fadeIn" />
 </div>
 
+---
+
+## 💙 About Me
+
 I like turning small ideas into real things, exploring interesting projects, and slowly building my own path.
+
+```ts
+const me = {
+  name: "hi 123",
+  vibe: "calm · curious · creative",
+  doingNow: ["learning", "building", "exploring"],
+  motto: "grow a little every day"
+}
+```
 
 ---
 
@@ -45,7 +56,7 @@ I like turning small ideas into real things, exploring interesting projects, and
 
 ---
 
-## 💙 About Me
+## ✨ A Little More
 
 <details>
 <summary>click to open</summary>
@@ -61,17 +72,7 @@ I like turning small ideas into real things, exploring interesting projects, and
 
 ---
 
-## 📈 My Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hzchang123&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=4EA1FF&line=4EA1FF&point=7DB7FF&area=true&area_color=4EA1FF" width="100%" alt="activity graph" />
-
-</div>
-
----
-
-## ✨ A Little Note
+## 🌙 A Little Note
 
 <details>
 <summary>open</summary>
@@ -87,6 +88,6 @@ I want it to feel a little more personal, a little more creative, and a little m
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1976D2,100:64B5F6&height=120&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5CFF,50:4EA1FF,100:8A7DFF&height=120&section=footer" />
 
 </div>
