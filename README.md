@@ -1,109 +1,143 @@
 
+<!-- ========== CYBERPUNK DEVELOPER SPACE ========== -->
+
 <div align="center">
 
-# ░▒▓ DEVELOPER SPACE ▓▒░
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080A1A,35:321078,70:713BFF,100:00D9FF&height=220&section=header&text=DEVELOPER%20SPACE&fontSize=42&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=PROJECTS%20%7C%20TECHNOLOGY%20%7C%20OPEN%20SOURCE&descAlignY=60&descSize=14" width="100%"/>
 
-### DIGITAL PROJECTS & OPEN SOURCE
+<br/>
 
-`BUILD` · `CREATE` · `INNOVATE`
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=00D9FF&center=true&vCenter=true&width=650&lines=BUILDING+IDEAS+INTO+REALITY;EXPLORING+AI+%26+SOFTWARE;CREATE.+INNOVATE.+DEVELOP.;WELCOME+TO+MY+DIGITAL+SPACE." />
 
-**SOFTWARE DEVELOPMENT | AI | OPEN SOURCE**
+<br/><br/>
+
+<img src="https://img.shields.io/badge/DEVELOPMENT-00D9FF?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-713BFF?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/OPEN%20SOURCE-FF4FD8?style=for-the-badge&logo=github&logoColor=white"/>
 
 </div>
 
 ---
 
-## ⚡ FEATURED PROJECTS
+<details open>
+<summary><b>⚡ FEATURED PROJECTS</b></summary>
+
+<br/>
 
 ### 🌦️ WeatherFit
 
-**AI-Powered Outfit Recommendation**
+**AI-Powered Intelligent Outfit Recommendation**
 
 An intelligent application combining weather information, clothing recognition and personalized outfit recommendations.
 
 - Weather-based outfit recommendations
 - AI clothing recognition
-- Daily outfit planning
+- Personalized outfit planning
 - Mobile application development
 
 `React Native` `Expo` `TypeScript`
 
-[Explore Repository](https://github.com/hanjiaqian123/-)
+[<b>→ EXPLORE PROJECT</b>](https://github.com/Zhaodong-Cai/WeatherFit)
 
 ---
 
 ### 🤖 MyAgent
 
-**Personal AI Agent Project**
+**Personal AI Agent**
 
-A Python-based project exploring personal assistant development and command-line interaction.
+A Python-based project exploring personal AI assistant development.
 
-- Interactive CLI
+- Interactive command-line interface
 - Command handling
 - Python application development
-- Agent development exploration
+- AI Agent exploration
 
 `Python` `Rich` `dotenv`
 
 ---
 
-## 🏢 TEAM & COLLABORATION
+</details>
+
+<details>
+<summary><b>🏢 TEAM & COLLABORATION — InnOSeed Lab</b></summary>
+
+<br/>
 
 ### InnOSeed Lab
 
-A collaborative software development organization.
+Collaborative software development and open-source projects.
 
-[Explore Organization →](https://github.com/CSU-InnOSeed)
+[<b>→ VISIT ORGANIZATION</b>](https://github.com/CSU-InnOSeed)
 
-**Public Team Repositories**
+#### Public Team Projects
 
-| Project | Description |
+| Repository | Description |
 |---|---|
 | [csu-teamup](https://github.com/CSU-InnOSeed/csu-teamup) | Team-up platform |
 | [csu-teamup-frontend](https://github.com/CSU-InnOSeed/csu-teamup-frontend) | Frontend development |
-| [decoding](https://github.com/CSU-InnOSeed/decoding) | Web security project |
+| [decoding](https://github.com/CSU-InnOSeed/decoding) | Team project |
 | [homepage](https://github.com/CSU-InnOSeed/homepage) | Organization website |
 
----
+</details>
 
-## 📂 PUBLIC REPOSITORIES
+<details>
+<summary><b>📂 PUBLIC REPOSITORIES</b></summary>
 
-### Personal Repositories
-
-- [WeatherFit](https://github.com/hanjiaqian123/-)
-- [GitHub Profile](https://github.com/hanjiaqian123/hanjiaqian123)
+<br/>
 
 ### Open Source Forks
 
-- [DeepTutor](https://github.com/hanjiaqian123/DeepTutor)
-  - Fork of HKUDS/DeepTutor
-- [Claude Code](https://github.com/hanjiaqian123/claude-code)
-  - Fork of anthropics/claude-code
+**DeepTutor**
 
----
+Forked from HKUDS/DeepTutor.
 
-## 🛠️ TECHNOLOGY
+[→ Repository](https://github.com/hanjiaqian123/DeepTutor)
 
-**Languages**
+**Claude Code**
+
+Forked from anthropics/claude-code.
+
+[→ Repository](https://github.com/hanjiaqian123/claude-code)
+
+</details>
+
+<details>
+<summary><b>🛠 TECHNOLOGY STACK</b></summary>
+
+<br/>
+
+<div align="center">
+
+**LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=cpp,python,ts,js,html,css&theme=dark"/>
+
+<br/><br/>
+
+**FRAMEWORKS & TOOLS**
+
+<img src="https://skillicons.dev/icons?i=react,git,github,vscode&theme=dark"/>
+
+</div>
+
+<br/>
 
 `C++` `Python` `TypeScript` `JavaScript`
 
-**Frameworks & Tools**
+`React Native` `React` `Expo`
 
-`React Native` `React` `Expo` `Git` `GitHub`
+`Git` `GitHub` `VS Code`
 
-**Exploring**
-
-`AI Agents` `LLMs` `Software Engineering`
+</details>
 
 ---
 
 <div align="center">
 
-### `> KEEP BUILDING_`
+### ░▒▓ SYSTEM STATUS: ACTIVE ▓▒░
 
-**END OF TRANSMISSION**
+`BUILD` ◆ `CREATE` ◆ `INNOVATE`
 
-`[ SYSTEM STATUS: ACTIVE ]`
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,40:713BFF,75:321078,100:080A1A&height=120&section=footer" width="100%"/>
 
 </div>
